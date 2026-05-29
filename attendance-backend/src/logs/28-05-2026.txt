@@ -1,0 +1,23 @@
+[13:32:15] Login failed : admin@gmail.com
+[13:34:22] Invalid password : admin@gmail.com
+[13:39:48] Login success : Jaya Sathya
+[14:53:53] Login success : Jaya Sathya
+[14:58:29] Employee added : Kumar
+[15:08:42] Employee updated : 2
+[15:14:07] Employee deleted : 2
+[15:30:14] Attendance Check-In : 1
+[15:32:50] Attendance Check-Out : 1
+[15:45:26] Face Registered : 1
+[16:43:23] Login success : Jaya Sathya
+[17:24:02] Employee deleted : 1
+[17:28:20] Invalid password : rahul@gmail.com
+[17:28:34] Invalid password : rahul@gmail.com
+[17:31:59] Login failed : admin@gmail.com
+[17:37:54] Login failed : admin@gmail.com
+[17:45:07] Add Employee Error : Cannot destructure property 'emp_code' of 'req.body' as it is undefined.
+[17:48:31] Employee added : SATHYA
+[17:49:00] Login failed : admin@gmail.com
+[17:49:29] Login success : SATHYA
+[17:50:54] Employee added : Saratha
+[17:58:37] Employee added : wert
+[17:58:46] Employee deleted : 7....
